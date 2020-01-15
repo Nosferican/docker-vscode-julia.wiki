@@ -1,0 +1,11 @@
+- Documentation
+  - [Manual](https://docs.julialang.org/en/v1/index.html)
+- Exercises
+  - [Exercises](https://exercism.io/tracks/julia)
+- Community
+  - [Discourse](https://discourse.julialang.org/)
+  - [Slack](https://julialang.slack.com/)
+- Tutorials
+  - [QuantEcon](https://julia.quantecon.org/index_toc.html)
+- Short Courses
+  - [Julia Academy](https://juliaacademy.com/)
